@@ -1,0 +1,19 @@
+
+# Backend dependencies
+fastapi
+uvicorn
+torch
+torchvision
+opencv-python-headless
+python-multipart
+numpy
+pillow
+transformers
+timm
+
+
+# Frontend dependencies
+streamlit
+requests
+pandas
+plotly
